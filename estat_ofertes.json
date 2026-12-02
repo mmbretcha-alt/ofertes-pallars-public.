@@ -1,20 +1,10 @@
 {
-  "data": "2026-11-30",
+  "data": "2026-12-02",
   "anuncis": {
-    "85d3cbe4cc1c88886687": {
+    "c764d6174cd8204e7234": {
       "font": "Sobirà Dinàmic",
-      "titol": "Operari/a per neteja pisos. escales, i habitacions hotels amb permis de conduir vigent",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/rec3QIvlxDMyibwog"
-    },
-    "6821b559b55b17aa37fa": {
-      "font": "Sobirà Dinàmic",
-      "titol": "RECEPCIONISTA",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/rec8patZfTlqW4zH0"
-    },
-    "203da3ee54b25358de92": {
-      "font": "Sobirà Dinàmic",
-      "titol": "Gerocultor/a torn matí",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recdMz5ZG1cf7iExA"
+      "titol": "Administratiu/va comptable",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recA7HyNQtWvScKBT"
     },
     "89334a4c1e833f59baa3": {
       "font": "Sobirà Dinàmic",
@@ -26,6 +16,16 @@
       "titol": "REPARTIDOR/A MAGATZEMISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recFZcsXS7bX46yHw"
     },
+    "225b2f34f4887a52c47c": {
+      "font": "Sobirà Dinàmic",
+      "titol": "Cuiner/a, Guarda de Refugi La Pleta del Prat (Tavascan)",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
+    },
+    "3390e2583c2ed2696d54": {
+      "font": "Sobirà Dinàmic",
+      "titol": "MONITORS/ES COLÒNIES ESCOLARS",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
+    },
     "8020c2162df8c64397e9": {
       "font": "Sobirà Dinàmic",
       "titol": "Monitor/a de menjador",
@@ -36,11 +36,6 @@
       "titol": "Personal de sala (cambrer/a)",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNGU9oIBeHUaqDN"
     },
-    "51187d542e15e2388c76": {
-      "font": "Sobirà Dinàmic",
-      "titol": "Gerocultor/a Torn Nit",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recoZ87GDndArvpHl"
-    },
     "e21d856df4f46732e92b": {
       "font": "Sobirà Dinàmic",
       "titol": "FCSA24226_ 1 plaça d’ OFICIAL 1 ESPAIS NATURALS PROTEGITS, grup laboral D1, a Forestal Catalana, SA",
@@ -50,6 +45,11 @@
       "font": "Sobirà Dinàmic",
       "titol": "Ajudant cuina",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recuFRPA5PS6cPQ2Q"
+    },
+    "c63de2f9553eb942d087": {
+      "font": "Sobirà Dinàmic",
+      "titol": "Camarero/a",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recVNQ7ynunlJzvRt"
     },
     "f5634237a2077d9b6edc": {
       "font": "Sobirà Dinàmic",
