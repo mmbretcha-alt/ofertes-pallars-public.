@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "anuncis": {
     "c764d6174cd8204e7234": {
       "font": "Sobirà Dinàmic",
@@ -11,20 +11,15 @@
       "titol": "Recepcionista",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recDZwhuehXgI9cO7"
     },
+    "2a2c2713f0fa89ad88d5": {
+      "font": "Sobirà Dinàmic",
+      "titol": "Cambrer/a",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/receDc2yXcy36vc4L"
+    },
     "43b2a7dc9143d7163004": {
       "font": "Sobirà Dinàmic",
       "titol": "REPARTIDOR/A MAGATZEMISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recFZcsXS7bX46yHw"
-    },
-    "225b2f34f4887a52c47c": {
-      "font": "Sobirà Dinàmic",
-      "titol": "Cuiner/a, Guarda de Refugi La Pleta del Prat (Tavascan)",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
-    },
-    "3390e2583c2ed2696d54": {
-      "font": "Sobirà Dinàmic",
-      "titol": "MONITORS/ES COLÒNIES ESCOLARS",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
     },
     "8020c2162df8c64397e9": {
       "font": "Sobirà Dinàmic",
@@ -35,6 +30,11 @@
       "font": "Sobirà Dinàmic",
       "titol": "Personal de sala (cambrer/a)",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNGU9oIBeHUaqDN"
+    },
+    "9bb72bff2d6173345684": {
+      "font": "Sobirà Dinàmic",
+      "titol": "RECEPCIONISTA",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     },
     "e21d856df4f46732e92b": {
       "font": "Sobirà Dinàmic",
