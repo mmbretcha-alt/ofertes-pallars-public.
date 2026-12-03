@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-02T04:38:38.949069+01:00",
+  "consulta": "2026-12-03T09:20:42.978934+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -18,11 +18,6 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recFZcsXS7bX46yHw"
     },
     {
-      "id": "recIwWwzYOz09k6bU",
-      "titol": "MONITORS/ES COLÒNIES ESCOLARS",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
-    },
-    {
       "id": "recNGU9oIBeHUaqDN",
       "titol": "Personal de sala (cambrer/a)",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNGU9oIBeHUaqDN"
@@ -33,14 +28,19 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recVNQ7ynunlJzvRt"
     },
     {
-      "id": "recg6Nxy5TUbEuOb3",
-      "titol": "Cuiner/a, Guarda de Refugi La Pleta del Prat (Tavascan)",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
+      "id": "receDc2yXcy36vc4L",
+      "titol": "Cambrer/a",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/receDc2yXcy36vc4L"
     },
     {
       "id": "recl3lYAcrMVbFkg6",
       "titol": "Monitor/a de menjador",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recl3lYAcrMVbFkg6"
+    },
+    {
+      "id": "recp0WXLppsycqkRm",
+      "titol": "RECEPCIONISTA",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     },
     {
       "id": "recrJI3cTLdEYuHCR",
@@ -59,15 +59,11 @@
     }
   ],
   "noves_respecte_a_la_web_anterior": [
-    "recA7HyNQtWvScKBT",
-    "recIwWwzYOz09k6bU",
-    "recVNQ7ynunlJzvRt",
-    "recg6Nxy5TUbEuOb3"
+    "receDc2yXcy36vc4L",
+    "recp0WXLppsycqkRm"
   ],
   "no_detectades_respecte_a_la_web_anterior": [
-    "rec3QIvlxDMyibwog",
-    "rec8patZfTlqW4zH0",
-    "recdMz5ZG1cf7iExA",
-    "recoZ87GDndArvpHl"
+    "recIwWwzYOz09k6bU",
+    "recg6Nxy5TUbEuOb3"
   ]
 }
