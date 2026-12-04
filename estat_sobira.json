@@ -1,12 +1,7 @@
 {
-  "consulta": "2026-12-03T09:20:42.978934+01:00",
+  "consulta": "2026-12-04T16:24:29.963041+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
-    {
-      "id": "recA7HyNQtWvScKBT",
-      "titol": "Administratiu/va comptable",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recA7HyNQtWvScKBT"
-    },
     {
       "id": "recDZwhuehXgI9cO7",
       "titol": "Recepcionista",
@@ -16,6 +11,11 @@
       "id": "recFZcsXS7bX46yHw",
       "titol": "REPARTIDOR/A MAGATZEMISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recFZcsXS7bX46yHw"
+    },
+    {
+      "id": "recIwWwzYOz09k6bU",
+      "titol": "MONITORS/ES COLÒNIES ESCOLARS",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
     },
     {
       "id": "recNGU9oIBeHUaqDN",
@@ -59,11 +59,9 @@
     }
   ],
   "noves_respecte_a_la_web_anterior": [
-    "receDc2yXcy36vc4L",
-    "recp0WXLppsycqkRm"
+    "recIwWwzYOz09k6bU"
   ],
   "no_detectades_respecte_a_la_web_anterior": [
-    "recIwWwzYOz09k6bU",
-    "recg6Nxy5TUbEuOb3"
+    "recA7HyNQtWvScKBT"
   ]
 }
