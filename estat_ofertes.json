@@ -1,11 +1,6 @@
 {
-  "data": "2026-12-03",
+  "data": "2026-12-04",
   "anuncis": {
-    "c764d6174cd8204e7234": {
-      "font": "Sobirà Dinàmic",
-      "titol": "Administratiu/va comptable",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recA7HyNQtWvScKBT"
-    },
     "89334a4c1e833f59baa3": {
       "font": "Sobirà Dinàmic",
       "titol": "Recepcionista",
@@ -20,6 +15,11 @@
       "font": "Sobirà Dinàmic",
       "titol": "REPARTIDOR/A MAGATZEMISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recFZcsXS7bX46yHw"
+    },
+    "3390e2583c2ed2696d54": {
+      "font": "Sobirà Dinàmic",
+      "titol": "MONITORS/ES COLÒNIES ESCOLARS",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
     },
     "8020c2162df8c64397e9": {
       "font": "Sobirà Dinàmic",
