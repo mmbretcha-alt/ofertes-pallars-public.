@@ -1,12 +1,7 @@
 {
-  "consulta": "2026-12-04T16:24:29.963041+01:00",
+  "consulta": "2026-12-05T16:57:25.865208+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
-    {
-      "id": "recDZwhuehXgI9cO7",
-      "titol": "Recepcionista",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recDZwhuehXgI9cO7"
-    },
     {
       "id": "recFZcsXS7bX46yHw",
       "titol": "REPARTIDOR/A MAGATZEMISTA",
@@ -31,6 +26,11 @@
       "id": "receDc2yXcy36vc4L",
       "titol": "Cambrer/a",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/receDc2yXcy36vc4L"
+    },
+    {
+      "id": "recg6Nxy5TUbEuOb3",
+      "titol": "Cuiner/a, Guarda de Refugi La Pleta del Prat (Tavascan)",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
     },
     {
       "id": "recl3lYAcrMVbFkg6",
@@ -59,9 +59,9 @@
     }
   ],
   "noves_respecte_a_la_web_anterior": [
-    "recIwWwzYOz09k6bU"
+    "recg6Nxy5TUbEuOb3"
   ],
   "no_detectades_respecte_a_la_web_anterior": [
-    "recA7HyNQtWvScKBT"
+    "recDZwhuehXgI9cO7"
   ]
 }
