@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-05T16:57:25.865208+01:00",
+  "consulta": "2026-12-06T16:58:49.815944+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -16,6 +16,16 @@
       "id": "recNGU9oIBeHUaqDN",
       "titol": "Personal de sala (cambrer/a)",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNGU9oIBeHUaqDN"
+    },
+    {
+      "id": "recRcL4wDvqTE3Ur9",
+      "titol": "TÈCNIC/A DE L'ATENEU COOPERATIU DE L'ALT PIRINEU I ARAN 2027",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recRcL4wDvqTE3Ur9"
+    },
+    {
+      "id": "recTRC9N5ZgHVmQWl",
+      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
     },
     {
       "id": "recVNQ7ynunlJzvRt",
@@ -46,22 +56,14 @@
       "id": "recrJI3cTLdEYuHCR",
       "titol": "FCSA24226_ 1 plaça d’ OFICIAL 1 ESPAIS NATURALS PROTEGITS, grup laboral D1, a Forestal Catalana, SA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recrJI3cTLdEYuHCR"
-    },
-    {
-      "id": "recuFRPA5PS6cPQ2Q",
-      "titol": "Ajudant cuina",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recuFRPA5PS6cPQ2Q"
-    },
-    {
-      "id": "recySJVL8ExfnayhA",
-      "titol": "Cambrer/a",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recySJVL8ExfnayhA"
     }
   ],
   "noves_respecte_a_la_web_anterior": [
-    "recg6Nxy5TUbEuOb3"
+    "recRcL4wDvqTE3Ur9",
+    "recTRC9N5ZgHVmQWl"
   ],
   "no_detectades_respecte_a_la_web_anterior": [
-    "recDZwhuehXgI9cO7"
+    "recuFRPA5PS6cPQ2Q",
+    "recySJVL8ExfnayhA"
   ]
 }
