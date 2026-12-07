@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-06T16:58:49.815944+01:00",
+  "consulta": "2026-12-07T21:15:50.993536+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -43,11 +43,6 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
     },
     {
-      "id": "recl3lYAcrMVbFkg6",
-      "titol": "Monitor/a de menjador",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recl3lYAcrMVbFkg6"
-    },
-    {
       "id": "recp0WXLppsycqkRm",
       "titol": "RECEPCIONISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
@@ -58,12 +53,8 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recrJI3cTLdEYuHCR"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [
-    "recRcL4wDvqTE3Ur9",
-    "recTRC9N5ZgHVmQWl"
-  ],
+  "noves_respecte_a_la_web_anterior": [],
   "no_detectades_respecte_a_la_web_anterior": [
-    "recuFRPA5PS6cPQ2Q",
-    "recySJVL8ExfnayhA"
+    "recl3lYAcrMVbFkg6"
   ]
 }
