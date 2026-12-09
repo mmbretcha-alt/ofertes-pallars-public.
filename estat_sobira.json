@@ -1,7 +1,12 @@
 {
-  "consulta": "2026-12-08T20:07:30.696757+01:00",
+  "consulta": "2026-12-09T22:45:58.153653+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
+    {
+      "id": "recCjK4qdxua865uJ",
+      "titol": "CAMBRAR/A DE PISOS",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recCjK4qdxua865uJ"
+    },
     {
       "id": "recFZcsXS7bX46yHw",
       "titol": "REPARTIDOR/A MAGATZEMISTA",
@@ -28,6 +33,11 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recVNQ7ynunlJzvRt"
     },
     {
+      "id": "recYDNPQzN5kWN2gR",
+      "titol": "PLAÇA DE PEÓ DE LA PLANTILLA DE PERSONAL LABORAL DE LA SOCIETAT MUNICIPAL DISTRIBUÏDORA D’ELECTRICITAT DE TÍRVIA, SL I FORMACIÓ D’UNA BORSA DE TREBALL",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recYDNPQzN5kWN2gR"
+    },
+    {
       "id": "receDc2yXcy36vc4L",
       "titol": "Cambrer/a",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/receDc2yXcy36vc4L"
@@ -38,14 +48,20 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
     },
     {
+      "id": "recl7LzNEWmmYMRKV",
+      "titol": "Cambrer/a de restaurant",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recl7LzNEWmmYMRKV"
+    },
+    {
       "id": "recp0WXLppsycqkRm",
       "titol": "RECEPCIONISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [],
-  "no_detectades_respecte_a_la_web_anterior": [
-    "recRcL4wDvqTE3Ur9",
-    "recrJI3cTLdEYuHCR"
-  ]
+  "noves_respecte_a_la_web_anterior": [
+    "recCjK4qdxua865uJ",
+    "recYDNPQzN5kWN2gR",
+    "recl7LzNEWmmYMRKV"
+  ],
+  "no_detectades_respecte_a_la_web_anterior": []
 }
