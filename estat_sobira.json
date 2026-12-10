@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-09T22:45:58.153653+01:00",
+  "consulta": "2026-12-11T00:35:18.035472+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -16,11 +16,6 @@
       "id": "recIwWwzYOz09k6bU",
       "titol": "MONITORS/ES COLÒNIES ESCOLARS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
-    },
-    {
-      "id": "recNGU9oIBeHUaqDN",
-      "titol": "Personal de sala (cambrer/a)",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNGU9oIBeHUaqDN"
     },
     {
       "id": "recTRC9N5ZgHVmQWl",
@@ -58,10 +53,8 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [
-    "recCjK4qdxua865uJ",
-    "recYDNPQzN5kWN2gR",
-    "recl7LzNEWmmYMRKV"
-  ],
-  "no_detectades_respecte_a_la_web_anterior": []
+  "noves_respecte_a_la_web_anterior": [],
+  "no_detectades_respecte_a_la_web_anterior": [
+    "recNGU9oIBeHUaqDN"
+  ]
 }
