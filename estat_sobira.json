@@ -1,7 +1,12 @@
 {
-  "consulta": "2026-12-11T00:35:18.035472+01:00",
+  "consulta": "2026-12-12T00:57:36.676819+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
+    {
+      "id": "recAPI2YKhT7IFBZk",
+      "titol": "RECEPCIONISTA",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recAPI2YKhT7IFBZk"
+    },
     {
       "id": "recCjK4qdxua865uJ",
       "titol": "CAMBRAR/A DE PISOS",
@@ -53,8 +58,8 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [],
-  "no_detectades_respecte_a_la_web_anterior": [
-    "recNGU9oIBeHUaqDN"
-  ]
+  "noves_respecte_a_la_web_anterior": [
+    "recAPI2YKhT7IFBZk"
+  ],
+  "no_detectades_respecte_a_la_web_anterior": []
 }
