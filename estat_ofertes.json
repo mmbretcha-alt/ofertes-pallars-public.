@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "anuncis": {
     "9b8dc90db25ed12674db": {
       "font": "Sobirà Dinàmic",
@@ -41,10 +41,10 @@
       "titol": "RECEPCIONISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     },
-    "af84df5611c1b76f93ee": {
+    "ec642e5f5cb84e0f9292": {
       "font": "Sobirà Dinàmic",
-      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
+      "titol": "CAMBRER/A",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recqkeBKdaBF5SnKJ"
     },
     "c63de2f9553eb942d087": {
       "font": "Sobirà Dinàmic",
@@ -165,6 +165,31 @@
       "font": "Consell Comarcal del Pallars Jussà",
       "titol": "Convocatòria del procés de selecció de personal funcionari d’un/a tècnic/a de protecció civil i serveis - Exp. 1983/2025",
       "url": "https://www.pallarsjussa.cat/tramits-i-gestions/convocatories-de-personal"
+    },
+    "bc99f4e4119cacd3626c": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "1 plaça de Psicòleg",
+      "url": "https://cido.diba.cat/oposicions/22596553"
+    },
+    "64e82c8234445922254c": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "2 places d'Arquitecte",
+      "url": "https://cido.diba.cat/oposicions/22596564"
+    },
+    "e96be82f67d61325ce09": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "2 places de Tècnic d'administració general (TAG)",
+      "url": "https://cido.diba.cat/oposicions/22596567"
+    },
+    "71f29bd9dde98c29928e": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "1 plaça de Cap de Deixalleria",
+      "url": "https://cido.diba.cat/oposicions/22596548"
+    },
+    "eebf17ee8663b1582449": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "1 plaça de Tècnic de joventut",
+      "url": "https://cido.diba.cat/oposicions/22314662"
     },
     "7c4a89b3f52ae9255e03": {
       "font": "Consell Comarcal del Pallars Sobirà",

@@ -1,7 +1,17 @@
 📢 OFERTES DE FEINA ALS PALLARS
-Actualització: 2026-12-14
+Actualització: 2026-12-15
 
-No s'han detectat registres nous respecte de l'última comprovació.
+Novetats detectades respecte de l'última comprovació: 6
+• Consell Comarcal del Pallars Sobirà: 5
+• Sobirà Dinàmic: 1
+
+Ofertes i documents nous:
+• CAMBRER/A (Sobirà Dinàmic)
+• 1 plaça de Psicòleg (Consell Comarcal del Pallars Sobirà)
+• 2 places d'Arquitecte (Consell Comarcal del Pallars Sobirà)
+• 2 places de Tècnic d'administració general (TAG) (Consell Comarcal del Pallars Sobirà)
+• 1 plaça de Cap de Deixalleria (Consell Comarcal del Pallars Sobirà)
+• 1 plaça de Tècnic de joventut (Consell Comarcal del Pallars Sobirà)
 
 🔗 Consulta les ofertes i els documents:
 https://mmbretcha-alt.github.io/ofertes-pallars-public./
