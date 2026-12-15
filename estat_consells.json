@@ -1,5 +1,5 @@
 {
-  "consultat_el": "2026-12-02T05:08:20.605493+01:00",
+  "consultat_el": "2026-12-15T04:20:46.345829+01:00",
   "avis": "Documents detectats; no s'ha validat que siguin places noves o amb inscripció oberta.",
   "fonts": {
     "Consell Comarcal del Pallars Jussà": [
@@ -184,6 +184,26 @@
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261130_comunicacio_anunci-convocatoria-aspirants-fase-oposicio-30112026.pdf"
       },
       {
+        "titol_document": "Anunci publicació aprovació provisional llistat admesos i exclosos 03122026",
+        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261203_publicacio_anunci_doc-anunci-publicacio-aprovacio-prov-llistat-admesos-i-exclosos-03122026.pdf"
+      },
+      {
+        "titol_document": "Anunci convocatòria aspirants per fase d’oposició i d’entrevista 09122026",
+        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261209_comunicacio_anunci-convocatoria-aspirants-fase-oposicio-09122026.pdf"
+      },
+      {
+        "titol_document": "Anunci aprovació definitiva llistat admesos i exclosos i nomenament tribunal 09122026",
+        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261209_comunicacio_doc-anunci-aprov-definitiva-llistat-admesos-i-exclosos-nomenament-tribunal-09122026.pdf"
+      },
+      {
+        "titol_document": "Anunci convocatòria aspirants per fase d’oposició i d’entrevista 10122026",
+        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261210_comunicacio_anunci-convocatoria-aspirants-fase-oposivio-i-entrevsita-10122026.pdf"
+      },
+      {
+        "titol_document": "Anunci publicació aprovació provisional llistat admesos i exclosos 1112026",
+        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261211_comunicacio_doc-anunci-publicacio-aprovacio-prov-llistat-admesos-i-exclosos-11122026.pdf"
+      },
+      {
         "titol_document": "Anunci de convocatòria i bases reguladores administratiu-rlt 85- c1",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/bases-reguladores-administratiu-rlt-85-c1.pdf"
       },
@@ -198,6 +218,26 @@
     ],
     "Consell Comarcal del Pallars Sobirà": [
       {
+        "titol_document": "[CIDO] 1 plaça de Tècnic de joventut (2026-10-09)",
+        "url": "https://cido.diba.cat/oposicions/22314662"
+      },
+      {
+        "titol_document": "[CIDO] 1 plaça de Cap de Deixalleria (2026-12-02)",
+        "url": "https://cido.diba.cat/oposicions/22596548"
+      },
+      {
+        "titol_document": "[CIDO] 1 plaça de Psicòleg (2026-12-02)",
+        "url": "https://cido.diba.cat/oposicions/22596553"
+      },
+      {
+        "titol_document": "[CIDO] 2 places d'Arquitecte (2026-12-02)",
+        "url": "https://cido.diba.cat/oposicions/22596564"
+      },
+      {
+        "titol_document": "[CIDO] 2 places de Tècnic d'administració general (TAG) (2026-12-02)",
+        "url": "https://cido.diba.cat/oposicions/22596567"
+      },
+      {
         "titol_document": "Descarrega Bases tècnic Forestal",
         "url": "https://seu-e.cat/documents/2789477/22161502/Bases+t%C3%A8cnic+Forestal/88a231d9-1e9a-42b0-9ad7-4b7512e7e228"
       },
@@ -206,5 +246,9 @@
         "url": "https://seu-e.cat/documents/2789477/22161502/Decret+convocat%C3%B2ria+Forestal/ed7fbf19-0b4f-4d62-ba48-f51dcb89a999"
       }
     ]
+  },
+  "fonts_no_actualitzades": {},
+  "fonts_fallback": {
+    "Consell Comarcal del Pallars Sobirà": "CIDO (Dades Obertes de Catalunya, Socrata a2hm-uzyj)"
   }
 }
