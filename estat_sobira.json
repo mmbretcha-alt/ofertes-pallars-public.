@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-13T23:19:57.586424+01:00",
+  "consulta": "2026-12-15T03:48:46.225448+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -21,11 +21,6 @@
       "id": "recIwWwzYOz09k6bU",
       "titol": "MONITORS/ES COLÒNIES ESCOLARS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
-    },
-    {
-      "id": "recTRC9N5ZgHVmQWl",
-      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
     },
     {
       "id": "recVNQ7ynunlJzvRt",
@@ -56,8 +51,17 @@
       "id": "recp0WXLppsycqkRm",
       "titol": "RECEPCIONISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
+    },
+    {
+      "id": "recqkeBKdaBF5SnKJ",
+      "titol": "CAMBRER/A",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recqkeBKdaBF5SnKJ"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [],
-  "no_detectades_respecte_a_la_web_anterior": []
+  "noves_respecte_a_la_web_anterior": [
+    "recqkeBKdaBF5SnKJ"
+  ],
+  "no_detectades_respecte_a_la_web_anterior": [
+    "recTRC9N5ZgHVmQWl"
+  ]
 }
