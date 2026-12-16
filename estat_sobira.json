@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-16T03:40:44.112822+01:00",
+  "consulta": "2026-12-16T18:37:38.993981+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -58,12 +58,6 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recw8qB4ZxNUGCsK4"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [
-    "recNF0HZ1hQwtKiIp",
-    "recw8qB4ZxNUGCsK4"
-  ],
-  "no_detectades_respecte_a_la_web_anterior": [
-    "recFZcsXS7bX46yHw",
-    "recqkeBKdaBF5SnKJ"
-  ]
+  "noves_respecte_a_la_web_anterior": [],
+  "no_detectades_respecte_a_la_web_anterior": []
 }
