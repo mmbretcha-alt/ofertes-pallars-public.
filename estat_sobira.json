@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-15T03:48:46.225448+01:00",
+  "consulta": "2026-12-16T03:40:44.112822+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -13,14 +13,14 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recCjK4qdxua865uJ"
     },
     {
-      "id": "recFZcsXS7bX46yHw",
-      "titol": "REPARTIDOR/A MAGATZEMISTA",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recFZcsXS7bX46yHw"
-    },
-    {
       "id": "recIwWwzYOz09k6bU",
       "titol": "MONITORS/ES COLÒNIES ESCOLARS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
+    },
+    {
+      "id": "recNF0HZ1hQwtKiIp",
+      "titol": "Cambrer/a",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNF0HZ1hQwtKiIp"
     },
     {
       "id": "recVNQ7ynunlJzvRt",
@@ -53,15 +53,17 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     },
     {
-      "id": "recqkeBKdaBF5SnKJ",
-      "titol": "CAMBRER/A",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recqkeBKdaBF5SnKJ"
+      "id": "recw8qB4ZxNUGCsK4",
+      "titol": "ADMINISTRATIU/VA DE SERVEIS GENERALS",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recw8qB4ZxNUGCsK4"
     }
   ],
   "noves_respecte_a_la_web_anterior": [
-    "recqkeBKdaBF5SnKJ"
+    "recNF0HZ1hQwtKiIp",
+    "recw8qB4ZxNUGCsK4"
   ],
   "no_detectades_respecte_a_la_web_anterior": [
-    "recTRC9N5ZgHVmQWl"
+    "recFZcsXS7bX46yHw",
+    "recqkeBKdaBF5SnKJ"
   ]
 }
