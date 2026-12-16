@@ -1,5 +1,5 @@
 {
-  "consultat_el": "2026-12-16T03:51:38.710748+01:00",
+  "consultat_el": "2026-12-16T18:50:59.885034+01:00",
   "avis": "Documents detectats; no s'ha validat que siguin places noves o amb inscripció oberta.",
   "fonts": {
     "Consell Comarcal del Pallars Jussà": [
@@ -210,6 +210,10 @@
         "url": "https://cido.diba.cat/oposicions/22596567"
       },
       {
+        "titol_document": "[CIDO] 1 plaça de Tècnic d'Administració General (TAG) (2026-12-11)",
+        "url": "https://cido.diba.cat/oposicions/22644699"
+      },
+      {
         "titol_document": "Descarrega Bases tècnic Forestal",
         "url": "https://seu-e.cat/documents/2789477/22161502/Bases+t%C3%A8cnic+Forestal/88a231d9-1e9a-42b0-9ad7-4b7512e7e228"
       },
@@ -219,7 +223,9 @@
       }
     ]
   },
-  "fonts_no_actualitzades": {},
+  "fonts_no_actualitzades": {
+    "Consell Comarcal del Pallars Jussà": "Locator.evaluate_all: TypeError: x.url.toLowerCase(...).endsWith is not a function\n    at eval (eval at evaluate (:377:30), <anonymous>:4:57)\n    at Array.filter (<anonymous>)\n    at eval (eval at evaluate (:377:30), <anonymous>:4:13)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)"
+  },
   "fonts_fallback": {
     "Consell Comarcal del Pallars Sobirà": "CIDO (Dades Obertes de Catalunya, Socrata a2hm-uzyj)"
   }
