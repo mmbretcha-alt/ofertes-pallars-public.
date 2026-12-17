@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-16T18:37:38.993981+01:00",
+  "consulta": "2026-12-17T14:49:07.394127+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -21,11 +21,6 @@
       "id": "recNF0HZ1hQwtKiIp",
       "titol": "Cambrer/a",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNF0HZ1hQwtKiIp"
-    },
-    {
-      "id": "recVNQ7ynunlJzvRt",
-      "titol": "Camarero/a",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recVNQ7ynunlJzvRt"
     },
     {
       "id": "recYDNPQzN5kWN2gR",
@@ -53,11 +48,20 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     },
     {
+      "id": "recqkeBKdaBF5SnKJ",
+      "titol": "CAMBRER/A",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recqkeBKdaBF5SnKJ"
+    },
+    {
       "id": "recw8qB4ZxNUGCsK4",
       "titol": "ADMINISTRATIU/VA DE SERVEIS GENERALS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recw8qB4ZxNUGCsK4"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [],
-  "no_detectades_respecte_a_la_web_anterior": []
+  "noves_respecte_a_la_web_anterior": [
+    "recqkeBKdaBF5SnKJ"
+  ],
+  "no_detectades_respecte_a_la_web_anterior": [
+    "recVNQ7ynunlJzvRt"
+  ]
 }
