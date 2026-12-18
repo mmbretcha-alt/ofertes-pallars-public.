@@ -1,16 +1,8 @@
 {
-  "consultat_el": "2026-12-17T15:02:39.143600+01:00",
+  "consultat_el": "2026-12-18T14:42:54.649699+01:00",
   "avis": "Documents detectats; no s'ha validat que siguin places noves o amb inscripció oberta.",
   "fonts": {
     "Consell Comarcal del Pallars Jussà": [
-      {
-        "titol_document": "Anunci de rectificació BOP",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20260518_uns-altres_doc-anunci-rectificacio-error-bopl-91-15052026.pdf"
-      },
-      {
-        "titol_document": "Anunci de convocatòria DOGC 9672 26052026",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20260526_uns-altres_publicacio-convocatoria-dogc-num-9672-de-26052026-1.pdf"
-      },
       {
         "titol_document": "Anunci de convocatòria i bases reguladores 08072026",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20260708_publicacio_anunci_doc-anunci-publicacio-bases-reguladores-i-convocatoria-proces-selectiu-08072026.pdf"
@@ -24,10 +16,6 @@
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20260722_uns-altres_doc-anunci-publicat-extracte-convocatoria-dogc-num-9710-17072026.pdf"
       },
       {
-        "titol_document": "Anunci publicació aprovació provisional llistat admesos i exclosos 0708206",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20260807_comunicacio_doc-anunci-publicacio-aprovacio-prov-llistat-admesos-i-exclosos-0708206.pdf"
-      },
-      {
         "titol_document": "Anunci publicació aprovació provisional llistat admesos i exclosos 13082026",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20260813_publicacio_anunci_doc-anunci-publicacio-aprovacio-prov-llistat-admesos-i-exclosos-13082026.pdf"
       },
@@ -38,10 +26,6 @@
       {
         "titol_document": "Anunci de convocatòria i bases reguladores 05102026",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261002_publicacio_doc-anunci-publicacio-bases-reguladores-i-convocatoria-proces-selectiu-dinamitzador-civic-1.pdf"
-      },
-      {
-        "titol_document": "Anunci aprovació definitiva llistat admesos i exclosos i nomenament tribunal 22102026",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261005_comunicacio_anunci-aprov-definitiva-llistat-admesos-i-exclosos-i-nomenament-tribunal-05102026.pdf"
       },
       {
         "titol_document": "Anunci de convocatòria i bases reguladores 05102026",
@@ -74,10 +58,6 @@
       {
         "titol_document": "Anunci de convocatòria i bases reguladores 23102026",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261023_publicacio_doc-anunci-publicacio-bases-reguladores-i-convocatoria-proces-selectiu-tecnic_a-proteccio-civil-02092026.pdf"
-      },
-      {
-        "titol_document": "Anunci convocatòria aspirants fase oposició i ratificació llista admesos i exclosos 27102026",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261027_comunicacio_anunci-convocatoria-aspirants-fase-oposicio-i-ratificacio-llista-admesos-i-exclosos-27102026.pdf"
       },
       {
         "titol_document": "Anunci de convocatòria i bases reguladores 28102026",
@@ -132,20 +112,12 @@
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261111_comunicacio_doc-anunci-publicacio-aprovacio-prov-llistat-admesos-i-exclosos-dinamitzador-civic-11112026.pdf"
       },
       {
-        "titol_document": "Anunci resultats fase oposició i convocatòria aspirants fase entrevista procés administratiu 10112026",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261112_comunicacio_anunci-convocatoria-aspirants-fase-entrevista-proces-administratiu-10112026.pdf"
-      },
-      {
         "titol_document": "Anunci publicació aprovació provisional llistat admesos i exclosos 16112026",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261117_comunicacio_doc-anunci-publicacio-aprovacio-prov-llistat-admesos-i-exclosos-16112026.pdf"
       },
       {
         "titol_document": "Anunci aprovació defnitiva llista admesos i exclosos i nomenament tribunal 19112026",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261119_comunicacio_anunci-aprov-definitiva-llistat-admesos-i-exclosos-i-nomenament-tribunal-educador-social-eaia-19112026.pdf"
-      },
-      {
-        "titol_document": "Anunci resultat baremació plaça administratiu",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261119_comunicacio_anunci-resultat-baremacio-placa-administratiu.pdf"
       },
       {
         "titol_document": "Anunci aprov definitiva llistat admesos i exclosos i nomenament tribunal 27112026",
@@ -176,16 +148,8 @@
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261211_comunicacio_doc-anunci-publicacio-aprovacio-prov-llistat-admesos-i-exclosos-11122026.pdf"
       },
       {
-        "titol_document": "Anunci de convocatòria i bases reguladores administratiu-rlt 85- c1",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/bases-reguladores-administratiu-rlt-85-c1.pdf"
-      },
-      {
         "titol_document": "Anunci publicat al BOE Núm. 255 14102026",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/boe-a-2026-21356.pdf"
-      },
-      {
-        "titol_document": "Anunci publicació BOP Núm. 89 13052026",
-        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/bop-bases-reguladores-administratiu-rlt-85-c1.pdf"
       }
     ],
     "Consell Comarcal del Pallars Sobirà": [
@@ -223,9 +187,7 @@
       }
     ]
   },
-  "fonts_no_actualitzades": {
-    "Consell Comarcal del Pallars Jussà": "Locator.evaluate_all: TypeError: x.url.toLowerCase(...).endsWith is not a function\n    at eval (eval at evaluate (:377:30), <anonymous>:4:57)\n    at Array.filter (<anonymous>)\n    at eval (eval at evaluate (:377:30), <anonymous>:4:13)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)"
-  },
+  "fonts_no_actualitzades": {},
   "fonts_fallback": {
     "Consell Comarcal del Pallars Sobirà": "CIDO (Dades Obertes de Catalunya, Socrata a2hm-uzyj)"
   }
