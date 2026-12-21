@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-20T13:54:26.415924+01:00",
+  "consulta": "2026-12-21T17:17:14.783610+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -23,6 +23,11 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNF0HZ1hQwtKiIp"
     },
     {
+      "id": "recTRC9N5ZgHVmQWl",
+      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
+    },
+    {
       "id": "recYDNPQzN5kWN2gR",
       "titol": "PLAÇA DE PEÓ DE LA PLANTILLA DE PERSONAL LABORAL DE LA SOCIETAT MUNICIPAL DISTRIBUÏDORA D’ELECTRICITAT DE TÍRVIA, SL I FORMACIÓ D’UNA BORSA DE TREBALL",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recYDNPQzN5kWN2gR"
@@ -36,11 +41,6 @@
       "id": "recg6Nxy5TUbEuOb3",
       "titol": "Cuiner/a, Guarda de Refugi La Pleta del Prat (Tavascan)",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
-    },
-    {
-      "id": "recl7LzNEWmmYMRKV",
-      "titol": "Cambrer/a de restaurant",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recl7LzNEWmmYMRKV"
     },
     {
       "id": "recp0WXLppsycqkRm",
@@ -58,6 +58,10 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recw8qB4ZxNUGCsK4"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [],
-  "no_detectades_respecte_a_la_web_anterior": []
+  "noves_respecte_a_la_web_anterior": [
+    "recTRC9N5ZgHVmQWl"
+  ],
+  "no_detectades_respecte_a_la_web_anterior": [
+    "recl7LzNEWmmYMRKV"
+  ]
 }
