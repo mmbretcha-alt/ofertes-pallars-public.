@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-20",
+  "data": "2026-12-21",
   "anuncis": {
     "9b8dc90db25ed12674db": {
       "font": "Sobirà Dinàmic",
@@ -26,11 +26,6 @@
       "titol": "MONITORS/ES COLÒNIES ESCOLARS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
     },
-    "742c8b8da32efce2e0d8": {
-      "font": "Sobirà Dinàmic",
-      "titol": "Cambrer/a de restaurant",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recl7LzNEWmmYMRKV"
-    },
     "cfd72a4f44725f07d95c": {
       "font": "Sobirà Dinàmic",
       "titol": "Cambrer/a",
@@ -45,6 +40,11 @@
       "font": "Sobirà Dinàmic",
       "titol": "CAMBRER/A",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recqkeBKdaBF5SnKJ"
+    },
+    "af84df5611c1b76f93ee": {
+      "font": "Sobirà Dinàmic",
+      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
     },
     "a60dfca44935c8eb5217": {
       "font": "Sobirà Dinàmic",
