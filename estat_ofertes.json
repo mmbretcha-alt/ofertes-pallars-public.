@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-21",
+  "data": "2026-12-22",
   "anuncis": {
     "9b8dc90db25ed12674db": {
       "font": "Sobirà Dinàmic",
@@ -15,6 +15,11 @@
       "font": "Sobirà Dinàmic",
       "titol": "Cambrer/a",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/receDc2yXcy36vc4L"
+    },
+    "4a3b0c825a4d88ad7db9": {
+      "font": "Sobirà Dinàmic",
+      "titol": "ADMINISTRATIU/VA",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/receKPBfIfjas5pzT"
     },
     "225b2f34f4887a52c47c": {
       "font": "Sobirà Dinàmic",
@@ -40,11 +45,6 @@
       "font": "Sobirà Dinàmic",
       "titol": "CAMBRER/A",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recqkeBKdaBF5SnKJ"
-    },
-    "af84df5611c1b76f93ee": {
-      "font": "Sobirà Dinàmic",
-      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
     },
     "a60dfca44935c8eb5217": {
       "font": "Sobirà Dinàmic",
@@ -171,10 +171,10 @@
       "titol": "1 plaça de Tècnic d'Administració General (TAG)",
       "url": "https://cido.diba.cat/oposicions/22644699"
     },
-    "71f29bd9dde98c29928e": {
+    "bc99f4e4119cacd3626c": {
       "font": "Consell Comarcal del Pallars Sobirà",
-      "titol": "1 plaça de Cap de Deixalleria",
-      "url": "https://cido.diba.cat/oposicions/22596548"
+      "titol": "1 plaça de Psicòleg",
+      "url": "https://cido.diba.cat/oposicions/22596553"
     },
     "e96be82f67d61325ce09": {
       "font": "Consell Comarcal del Pallars Sobirà",
@@ -186,10 +186,10 @@
       "titol": "2 places d'Arquitecte",
       "url": "https://cido.diba.cat/oposicions/22596564"
     },
-    "bc99f4e4119cacd3626c": {
+    "71f29bd9dde98c29928e": {
       "font": "Consell Comarcal del Pallars Sobirà",
-      "titol": "1 plaça de Psicòleg",
-      "url": "https://cido.diba.cat/oposicions/22596553"
+      "titol": "1 plaça de Cap de Deixalleria",
+      "url": "https://cido.diba.cat/oposicions/22596548"
     },
     "eebf17ee8663b1582449": {
       "font": "Consell Comarcal del Pallars Sobirà",
