@@ -1,5 +1,5 @@
 {
-  "consultat_el": "2026-12-21T17:44:03.135928+01:00",
+  "consultat_el": "2026-12-22T15:51:30.960587+01:00",
   "avis": "Documents detectats; no s'ha validat que siguin places noves o amb inscripció oberta.",
   "fonts": {
     "Consell Comarcal del Pallars Jussà": [
@@ -146,6 +146,10 @@
       {
         "titol_document": "Anunci publicació aprovació provisional llistat admesos i exclosos 1112026",
         "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261211_comunicacio_doc-anunci-publicacio-aprovacio-prov-llistat-admesos-i-exclosos-11122026.pdf"
+      },
+      {
+        "titol_document": "Anunci resultat de la baremació 21122026",
+        "url": "https://www.pallarsjussa.cat/tramits-i-gestions/20261221_comunicacio_doc-anunci-acta-baremacio-21122026.pdf"
       },
       {
         "titol_document": "Anunci publicat al BOE Núm. 255 14102026",
