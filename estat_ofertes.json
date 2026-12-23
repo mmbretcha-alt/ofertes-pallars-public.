@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "anuncis": {
     "9b8dc90db25ed12674db": {
       "font": "Sobirà Dinàmic",
@@ -171,6 +171,11 @@
       "titol": "1 plaça de Tècnic d'Administració General (TAG)",
       "url": "https://cido.diba.cat/oposicions/22644699"
     },
+    "71f29bd9dde98c29928e": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "1 plaça de Cap de Deixalleria",
+      "url": "https://cido.diba.cat/oposicions/22596548"
+    },
     "bc99f4e4119cacd3626c": {
       "font": "Consell Comarcal del Pallars Sobirà",
       "titol": "1 plaça de Psicòleg",
@@ -185,11 +190,6 @@
       "font": "Consell Comarcal del Pallars Sobirà",
       "titol": "2 places d'Arquitecte",
       "url": "https://cido.diba.cat/oposicions/22596564"
-    },
-    "71f29bd9dde98c29928e": {
-      "font": "Consell Comarcal del Pallars Sobirà",
-      "titol": "1 plaça de Cap de Deixalleria",
-      "url": "https://cido.diba.cat/oposicions/22596548"
     },
     "eebf17ee8663b1582449": {
       "font": "Consell Comarcal del Pallars Sobirà",
