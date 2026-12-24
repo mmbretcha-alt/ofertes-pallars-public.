@@ -1,16 +1,6 @@
 {
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "anuncis": {
-    "9b8dc90db25ed12674db": {
-      "font": "Sobirà Dinàmic",
-      "titol": "RECEPCIONISTA",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recAPI2YKhT7IFBZk"
-    },
-    "20486d06e60ca3a16993": {
-      "font": "Sobirà Dinàmic",
-      "titol": "CAMBRAR/A DE PISOS",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recCjK4qdxua865uJ"
-    },
     "2a2c2713f0fa89ad88d5": {
       "font": "Sobirà Dinàmic",
       "titol": "Cambrer/a",
@@ -21,15 +11,15 @@
       "titol": "ADMINISTRATIU/VA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/receKPBfIfjas5pzT"
     },
-    "225b2f34f4887a52c47c": {
-      "font": "Sobirà Dinàmic",
-      "titol": "Cuiner/a, Guarda de Refugi La Pleta del Prat (Tavascan)",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
-    },
     "3390e2583c2ed2696d54": {
       "font": "Sobirà Dinàmic",
       "titol": "MONITORS/ES COLÒNIES ESCOLARS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recIwWwzYOz09k6bU"
+    },
+    "bde6dec5f117a561ff22": {
+      "font": "Sobirà Dinàmic",
+      "titol": "Cambrer/a de pisos",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/reclF3rPSjbpuxeXc"
     },
     "cfd72a4f44725f07d95c": {
       "font": "Sobirà Dinàmic",
@@ -41,10 +31,10 @@
       "titol": "RECEPCIONISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     },
-    "ec642e5f5cb84e0f9292": {
+    "af84df5611c1b76f93ee": {
       "font": "Sobirà Dinàmic",
-      "titol": "CAMBRER/A",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recqkeBKdaBF5SnKJ"
+      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
     },
     "a60dfca44935c8eb5217": {
       "font": "Sobirà Dinàmic",
@@ -171,25 +161,25 @@
       "titol": "1 plaça de Tècnic d'Administració General (TAG)",
       "url": "https://cido.diba.cat/oposicions/22644699"
     },
-    "71f29bd9dde98c29928e": {
+    "64e82c8234445922254c": {
       "font": "Consell Comarcal del Pallars Sobirà",
-      "titol": "1 plaça de Cap de Deixalleria",
-      "url": "https://cido.diba.cat/oposicions/22596548"
+      "titol": "2 places d'Arquitecte",
+      "url": "https://cido.diba.cat/oposicions/22596564"
     },
     "bc99f4e4119cacd3626c": {
       "font": "Consell Comarcal del Pallars Sobirà",
       "titol": "1 plaça de Psicòleg",
       "url": "https://cido.diba.cat/oposicions/22596553"
     },
+    "71f29bd9dde98c29928e": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "1 plaça de Cap de Deixalleria",
+      "url": "https://cido.diba.cat/oposicions/22596548"
+    },
     "e96be82f67d61325ce09": {
       "font": "Consell Comarcal del Pallars Sobirà",
       "titol": "2 places de Tècnic d'administració general (TAG)",
       "url": "https://cido.diba.cat/oposicions/22596567"
-    },
-    "64e82c8234445922254c": {
-      "font": "Consell Comarcal del Pallars Sobirà",
-      "titol": "2 places d'Arquitecte",
-      "url": "https://cido.diba.cat/oposicions/22596564"
     },
     "eebf17ee8663b1582449": {
       "font": "Consell Comarcal del Pallars Sobirà",
