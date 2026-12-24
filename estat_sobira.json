@@ -1,17 +1,7 @@
 {
-  "consulta": "2026-12-23T15:23:55.117744+01:00",
+  "consulta": "2026-12-24T15:25:24.483238+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
-    {
-      "id": "recAPI2YKhT7IFBZk",
-      "titol": "RECEPCIONISTA",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recAPI2YKhT7IFBZk"
-    },
-    {
-      "id": "recCjK4qdxua865uJ",
-      "titol": "CAMBRAR/A DE PISOS",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recCjK4qdxua865uJ"
-    },
     {
       "id": "recIwWwzYOz09k6bU",
       "titol": "MONITORS/ES COLÒNIES ESCOLARS",
@@ -21,6 +11,11 @@
       "id": "recNF0HZ1hQwtKiIp",
       "titol": "Cambrer/a",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNF0HZ1hQwtKiIp"
+    },
+    {
+      "id": "recTRC9N5ZgHVmQWl",
+      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
     },
     {
       "id": "recYDNPQzN5kWN2gR",
@@ -38,9 +33,9 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/receKPBfIfjas5pzT"
     },
     {
-      "id": "recg6Nxy5TUbEuOb3",
-      "titol": "Cuiner/a, Guarda de Refugi La Pleta del Prat (Tavascan)",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recg6Nxy5TUbEuOb3"
+      "id": "reclF3rPSjbpuxeXc",
+      "titol": "Cambrer/a de pisos",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/reclF3rPSjbpuxeXc"
     },
     {
       "id": "recp0WXLppsycqkRm",
@@ -48,16 +43,19 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
     },
     {
-      "id": "recqkeBKdaBF5SnKJ",
-      "titol": "CAMBRER/A",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recqkeBKdaBF5SnKJ"
-    },
-    {
       "id": "recw8qB4ZxNUGCsK4",
       "titol": "ADMINISTRATIU/VA DE SERVEIS GENERALS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recw8qB4ZxNUGCsK4"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [],
-  "no_detectades_respecte_a_la_web_anterior": []
+  "noves_respecte_a_la_web_anterior": [
+    "recTRC9N5ZgHVmQWl",
+    "reclF3rPSjbpuxeXc"
+  ],
+  "no_detectades_respecte_a_la_web_anterior": [
+    "recAPI2YKhT7IFBZk",
+    "recCjK4qdxua865uJ",
+    "recg6Nxy5TUbEuOb3",
+    "recqkeBKdaBF5SnKJ"
+  ]
 }
