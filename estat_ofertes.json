@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "anuncis": {
     "2a2c2713f0fa89ad88d5": {
       "font": "Sobirà Dinàmic",
@@ -40,11 +40,6 @@
       "font": "Sobirà Dinàmic",
       "titol": "ADMINISTRATIU/VA DE SERVEIS GENERALS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recw8qB4ZxNUGCsK4"
-    },
-    "3380099a1fe74e4c51f4": {
-      "font": "Sobirà Dinàmic",
-      "titol": "PLAÇA DE PEÓ DE LA PLANTILLA DE PERSONAL LABORAL DE LA SOCIETAT MUNICIPAL DISTRIBUÏDORA D’ELECTRICITAT DE TÍRVIA, SL I FORMACIÓ D’UNA BORSA DE TREBALL",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recYDNPQzN5kWN2gR"
     },
     "7667072f6ca163a623a5": {
       "font": "SOC – Feina Activa",
@@ -161,15 +156,15 @@
       "titol": "1 plaça de Tècnic d'Administració General (TAG)",
       "url": "https://cido.diba.cat/oposicions/22644699"
     },
-    "64e82c8234445922254c": {
-      "font": "Consell Comarcal del Pallars Sobirà",
-      "titol": "2 places d'Arquitecte",
-      "url": "https://cido.diba.cat/oposicions/22596564"
-    },
     "bc99f4e4119cacd3626c": {
       "font": "Consell Comarcal del Pallars Sobirà",
       "titol": "1 plaça de Psicòleg",
       "url": "https://cido.diba.cat/oposicions/22596553"
+    },
+    "64e82c8234445922254c": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "2 places d'Arquitecte",
+      "url": "https://cido.diba.cat/oposicions/22596564"
     },
     "71f29bd9dde98c29928e": {
       "font": "Consell Comarcal del Pallars Sobirà",
