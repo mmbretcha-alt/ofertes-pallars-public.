@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-24T15:25:24.483238+01:00",
+  "consulta": "2026-12-25T15:19:57.373012+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -16,11 +16,6 @@
       "id": "recTRC9N5ZgHVmQWl",
       "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
-    },
-    {
-      "id": "recYDNPQzN5kWN2gR",
-      "titol": "PLAÇA DE PEÓ DE LA PLANTILLA DE PERSONAL LABORAL DE LA SOCIETAT MUNICIPAL DISTRIBUÏDORA D’ELECTRICITAT DE TÍRVIA, SL I FORMACIÓ D’UNA BORSA DE TREBALL",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recYDNPQzN5kWN2gR"
     },
     {
       "id": "receDc2yXcy36vc4L",
@@ -48,14 +43,8 @@
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recw8qB4ZxNUGCsK4"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [
-    "recTRC9N5ZgHVmQWl",
-    "reclF3rPSjbpuxeXc"
-  ],
+  "noves_respecte_a_la_web_anterior": [],
   "no_detectades_respecte_a_la_web_anterior": [
-    "recAPI2YKhT7IFBZk",
-    "recCjK4qdxua865uJ",
-    "recg6Nxy5TUbEuOb3",
-    "recqkeBKdaBF5SnKJ"
+    "recYDNPQzN5kWN2gR"
   ]
 }
