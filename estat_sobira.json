@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-27T15:00:37.843158+01:00",
+  "consulta": "2026-12-28T18:17:15.840358+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -41,8 +41,15 @@
       "id": "recw8qB4ZxNUGCsK4",
       "titol": "ADMINISTRATIU/VA DE SERVEIS GENERALS",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recw8qB4ZxNUGCsK4"
+    },
+    {
+      "id": "reczYjXXULHcyimmR",
+      "titol": "AUXILIAR ADMINISTRATIU/VA",
+      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/reczYjXXULHcyimmR"
     }
   ],
-  "noves_respecte_a_la_web_anterior": [],
+  "noves_respecte_a_la_web_anterior": [
+    "reczYjXXULHcyimmR"
+  ],
   "no_detectades_respecte_a_la_web_anterior": []
 }
