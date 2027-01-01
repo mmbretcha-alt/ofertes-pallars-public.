@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "anuncis": {
     "2a2c2713f0fa89ad88d5": {
       "font": "Sobirà Dinàmic",
@@ -30,11 +30,6 @@
       "font": "Sobirà Dinàmic",
       "titol": "RECEPCIONISTA",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recp0WXLppsycqkRm"
-    },
-    "af84df5611c1b76f93ee": {
-      "font": "Sobirà Dinàmic",
-      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
     },
     "a60dfca44935c8eb5217": {
       "font": "Sobirà Dinàmic",
@@ -161,25 +156,25 @@
       "titol": "1 plaça de Tècnic d'Administració General (TAG)",
       "url": "https://cido.diba.cat/oposicions/22644699"
     },
-    "e96be82f67d61325ce09": {
-      "font": "Consell Comarcal del Pallars Sobirà",
-      "titol": "2 places de Tècnic d'administració general (TAG)",
-      "url": "https://cido.diba.cat/oposicions/22596567"
-    },
     "64e82c8234445922254c": {
       "font": "Consell Comarcal del Pallars Sobirà",
       "titol": "2 places d'Arquitecte",
       "url": "https://cido.diba.cat/oposicions/22596564"
     },
-    "bc99f4e4119cacd3626c": {
+    "e96be82f67d61325ce09": {
       "font": "Consell Comarcal del Pallars Sobirà",
-      "titol": "1 plaça de Psicòleg",
-      "url": "https://cido.diba.cat/oposicions/22596553"
+      "titol": "2 places de Tècnic d'administració general (TAG)",
+      "url": "https://cido.diba.cat/oposicions/22596567"
     },
     "71f29bd9dde98c29928e": {
       "font": "Consell Comarcal del Pallars Sobirà",
       "titol": "1 plaça de Cap de Deixalleria",
       "url": "https://cido.diba.cat/oposicions/22596548"
+    },
+    "bc99f4e4119cacd3626c": {
+      "font": "Consell Comarcal del Pallars Sobirà",
+      "titol": "1 plaça de Psicòleg",
+      "url": "https://cido.diba.cat/oposicions/22596553"
     },
     "eebf17ee8663b1582449": {
       "font": "Consell Comarcal del Pallars Sobirà",
