@@ -1,5 +1,5 @@
 {
-  "consulta": "2026-12-31T15:55:25.710336+01:00",
+  "consulta": "2027-01-01T16:25:28.290525+01:00",
   "font": "Sobirà Dinàmic",
   "ofertes": [
     {
@@ -11,11 +11,6 @@
       "id": "recNF0HZ1hQwtKiIp",
       "titol": "Cambrer/a",
       "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recNF0HZ1hQwtKiIp"
-    },
-    {
-      "id": "recTRC9N5ZgHVmQWl",
-      "titol": "Ofertes de feina de l'Oficina de Treball de Tremp (SOC) al Pallars Sobirà i Pallars Jussà",
-      "url": "https://airtable.com/embed/apptN0FjMw1fO29PR/shrYiG7hgkudJrcz8/tblnRgFhEJKw2oEYx/viwxdniTPQ3CmQHAG/recTRC9N5ZgHVmQWl"
     },
     {
       "id": "receDc2yXcy36vc4L",
@@ -49,5 +44,7 @@
     }
   ],
   "noves_respecte_a_la_web_anterior": [],
-  "no_detectades_respecte_a_la_web_anterior": []
+  "no_detectades_respecte_a_la_web_anterior": [
+    "recTRC9N5ZgHVmQWl"
+  ]
 }
